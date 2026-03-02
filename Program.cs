@@ -1,5 +1,5 @@
 ﻿Wizard wizardA = new Wizard("Korlep", 5);
-Wizard wizardB = new Wizard("Amimir", 10);
+Wizard wizardB = new Wizard("Amimir ", 10);
 
 Console.WriteLine("Permainan dimulai...\n");
 Console.WriteLine("Statistik Awal");

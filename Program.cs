@@ -6,14 +6,20 @@ Console.WriteLine("Statistik Awal");
 wizardA.ShowStats();
 wizardB.ShowStats();
 
-wizardA.Attack(wizardB);
-wizardB.Attack(wizardA);
-wizardA.Attack(wizardB);
 
 Console.WriteLine("Permainan selesai...");
 Console.WriteLine("Statistik Akhir");
 wizardA.ShowStats();
 wizardB.ShowStats();
+
+
+
+
+//wizardA.Attack(wizardB);
+//wizardB.Attack(wizardA);
+//wizardA.Attack(wizardB);
+//wizardB.Heal();
+
 
 public class Wizard
 
@@ -44,6 +50,25 @@ public class Wizard
         Console.WriteLine($"{Name} menyerang {enemyObj.Name}");
         Console.WriteLine($"Sisa energi {enemyObj.Name}: {enemyObj.Energy}\n");
     }
-
+   
+    public void Heal()
+    {
+        if (Energy >= 100)
+        {
+            Console.WriteLine("Gagal melakukan heal. Energi sudah mencapai maksimum!");
+        }
+        else
+        {
+            if (Energy > 95)
+            {
+                Energy > 100;
+            }
+            else
+            {
+                Energy += 5;
+            }
+            Console.WriteLine($"{Name} berhasil melakukan heal. Energi meningkat menjadi {Energy}");
+        }
+    }
 
 }
